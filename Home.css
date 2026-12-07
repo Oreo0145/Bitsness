@@ -1,0 +1,302 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* remove scrollbar on right side */
+html::-webkit-scrollbar {
+  display: none;
+}
+html {
+  scrollbar-width: none; /* Firefox & modern browsers */
+  -ms-overflow-style: none; /* Legacy IE and Edge */
+}
+
+/*==Button Design==*/
+.assetBtn{
+    justify-self: end;
+    padding: 8px 16px;
+    background-color: rgb(57, 255, 20);
+    color: black;
+    text-decoration: none;
+    border-radius: 2px;
+    border-bottom: 3px solid rgb(44, 201, 16);
+    border-left: 3px solid rgb(44, 201, 16);
+
+}
+.assetBtn:hover{
+    background-color: rgb(47, 216, 17);
+    border: none;
+}
+
+/*==Top Bar design==*/
+.topBar{
+    position: sticky;
+    background-color: black;
+    top: 0;
+    left: 0;
+    height: 64px;
+    padding: 0 24px;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+.logo{
+    color: White;
+}
+
+.Menu{
+    display: flex;
+    gap: 100px;
+}
+.Menu a{
+    text-decoration: none;
+    color: white;
+}
+.Menu a:hover{
+    color: rgb(57, 255, 20);
+}
+#Home{
+    color: rgb(57, 255, 20);
+}
+
+/*==INTRO==*/
+.marqueeTick{
+    background-color: black;
+    color: rgb(47, 216, 17);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 10px;
+    padding-top: 50px;
+}
+.marqueeTrack{
+    display: inline-flex;
+    animation: scrollRight 15s linear infinite;
+}
+.marqueeTrack span{
+    flex-shrink: 0;
+}
+@keyframes scrollRight {
+    from{transform:translateX(-50%);}
+    to{transform:translateX(0);}
+}
+.Intro{
+    height: 700px;
+    background-color: black;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.introBox{
+    height: 500px;
+    padding: 90px;
+}
+.introBox img{
+    height: 450px;
+}
+#introBox_left{
+    padding-top: 150px;
+}
+#introBtn{
+    margin-top: 30px;
+}
+.introBox p{
+    text-align: justify;
+    color: rgb(192, 192, 192);
+}
+.introBox h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 60px;
+}
+
+/*==Skills==*/
+.Skills{
+    background-color: black;
+    color: white;
+    padding: 30px;
+}
+.Skills_p1{
+    margin-top: 60px;
+    padding: 30px;
+}
+.Skills_p1 h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 30px;
+}
+.Skills_Content{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 70px;
+    max-width: 1300px;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+.Content{
+    text-align: justify;
+}
+.Content p{
+    line-height: 1.8;
+}
+
+/*==Riderect==*/
+.Redirect{
+    padding: 30px;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.Redirect h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 25px;
+}
+.Redirect div{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/*==Contact/Bottom Bar==*/
+.Banner{
+    font-family: "Press Start 2P", system-ui;
+    text-align: center;
+    background-color: rgb(95, 43, 226);
+    height: 90px;
+    padding: 10px;
+}
+.Contact{
+    border-top: 2px solid rgb(45, 44, 44);
+    padding: 10px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: white;
+    background-color: black;
+    max-width: 1800px;
+    gap: 30px;
+    margin: 0 auto;
+}
+.ContactBox{
+    padding: 10px; 
+}
+.ContactBox h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 20px;
+}
+.myContact{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.myContact img{
+    width: 32px;
+    height: 32px;
+}
+#socials{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin: 0 auto;
+}
+
+/*Tablet*/
+@media (max-width: 1024px) {
+    .Menu { gap: 40px; }
+
+    .Intro { height: auto; }
+    .introBox { height: auto; padding: 40px; }
+    #introBox_left { padding-top: 60px; }
+    .introBox h1 { font-size: clamp(36px, 6vw, 56px); }
+    .introBox img { height: auto; max-width: 100%; }
+
+    .Skills_Content { grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 50px; }
+
+    .Contact { padding: 10px 24px; gap: 16px; }
+}
+
+/*Phone*/
+@media (max-width: 768px) {
+    /* Top bar: logo + button on row 1, menu on row 2 */
+
+    .topBar {
+        height: auto;
+        padding: 12px 16px;
+        grid-template-columns: 1fr auto;
+        row-gap: 10px;
+    }
+    .Menu {
+        grid-column: 1 / -1;
+        order: 3;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+    }
+
+    .marqueeTick { padding-top: 24px; }
+
+    .Intro { grid-template-columns: 1fr; gap: 0; }
+    .introBox { padding: 24px 20px; }
+    #introBox_left { padding-top: 24px; }
+    .introBox h1 { font-size: clamp(28px, 9vw, 40px); }
+    .introBox p { text-align: left; }
+    .introBox img { display: block; margin: 0 auto; max-width: 320px; width: 100%; }
+
+    .Skills { padding: 16px; }
+    .Skills_p1 { margin-top: 30px; padding: 16px; }
+    .Skills_p1 h1 { font-size: 22px; }
+    .Skills_Content { grid-template-columns: 1fr; gap: 32px; margin-top: 30px; }
+    .Content { text-align: left; }
+
+    .Redirect { padding: 20px 16px; }
+    .Redirect h1 { font-size: 18px; line-height: 1.5; }
+
+    .Banner { height: auto; padding: 14px 10px; font-size: 14px; }
+
+    .Contact { grid-template-columns: 1fr; padding: 10px 16px; }
+    .ContactBox h1 { font-size: 16px; }
+    #socials { flex-wrap: wrap; gap: 14px; }
+}
+
+/*small phone*/
+@media (max-width: 480px) {
+    .Menu { gap: 10px 16px; font-size: 14px; }
+    .logo img{
+        max-width: 200px;
+    }
+    .assetBtn { padding: 6px 12px; font-size: 14px; }
+    .Skills_p1 h1 { font-size: 18px; }
+    .Redirect h1 { font-size: 15px; }
+}
+
+/*Overflow fix*/
+html, body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img, video, svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Let grid children shrink below their content width, the usual cause of right-side gaps */
+.topBar > *, .Intro > *, .Skills_Content > *, .aboutcontent > *,
+#processlayout > *, .Portfolio_Gallery > *, .Commission > *,
+.formRow > *, .Contact > * {
+    min-width: 0;
+}
+
+/* Long words, emails and headings wrap instead of pushing the page wider */
+h1, h2, h3, h5, p, a, label, .myContact {
+    overflow-wrap: anywhere;
+}
+
+input[type="text"], input[type="email"], textarea {
+    max-width: 100%;
+}

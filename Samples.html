@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitsness Store</title>
+    <link rel="icon" type="images/png" href="images/favIcon.png">
+    <link rel="stylesheet" href="Samples.css">
+    <link rel="stylesheet" href="Effects.css">
+    
+    <!--Pixel font family-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <!-- jetbrains font familty-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--Top Bar Navigation-->
+    <div class="topBar">
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.png" alt="bitsness logo"></a>
+        </div>
+
+        <nav class="Menu">
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="" id="Samples">Samples</a>
+            <a href="Portfolio.html">Portfolio</a>
+        </nav>
+
+        <a href="" class="assetBtn">Get Assets</a>
+    </div>
+
+    <!--Portfolio-->
+    <div class="Portfolio">
+        <div class="Portfolio_p1">
+            <h1 class="pop-up">Sample assets FOR FREE!</h1>
+            <p class="pop-up delay-1">Here you'll find a selection of my work. <br> Explore my projects to learn more about what I do</p>
+        </div>
+        <div class="Portfolio_Gallery">
+            <div class="GalBox">
+                <div class="assets">
+                    <img src="images/grassyTileSets.png" alt="">
+                    <img src="images/caveTileSets.png" alt="">
+                </div>
+                
+                <h2>Tile Sets for Platformer Games</h2>
+                <p>A collection of pixel-art terrain tiles designed for 2D platformer games. These assets include grassy surfaces, dirt blocks, slopes, and environmental transitions that help developers build detailed and visually consistent game levels.s</p>
+                <a href="TilesetPack.rar" download="TilesetPack.rar"><button class="Download"><img src="images/download.png" alt="Download icon"></button></a>
+            </div>
+            <div class="GalBox">
+                <div class="assets">
+                    <img src="images/item Assets.png" alt="">
+                    <img src="images/weapons assets.png" alt="">
+                </div>
+
+                <h2>Item assets</h2>
+                <p>Various pixel-art objects and collectibles designed to bring more life and interaction to game worlds. These include usable items, treasures, decorations, and other objects that complement a game's visual style.</p>
+                <a href="ItemAssets.rar" download="ItemAssets.rar"><button class="Download"><img src="images/download.png" alt="Download icon"></button></a>
+            </div>
+            <div class="GalBox">
+                <div class="assets">
+                    <img src="images/Characters.png" alt="">
+                    <img src="images/Enemy Characters.png" alt="">
+                </div>
+
+                <h2>Characters</h2>
+                <p>Pixel-art characters created to give games personality and identity. From playable heroes to NPCs and other character designs, each asset is crafted with distinct appearances and styles suitable for 2D games.</p>
+                <a href="CharacterPack.rar" download="CharacterPack.rar"><button class="Download"><img src="images/download.png" alt="Download icon"></button></a>
+            </div>
+            <div class="GalBox">
+                <div class="assets">
+                    <img src="images/environmentAsset.png" alt="">
+                    <img src="images/natureAsset.png" alt="">
+                </div>
+                
+                <h2>Environment Assets</h2>
+                <p>A collection of pixel-art environmental elements designed to enrich game settings. These include vegetation, rocks, structures, decorations, and other scenery that help create immersive and detailed environments.</p>
+                <a href="EnvironmentPack.rar" download="EnvironmentPack.rar"><button class="Download"><img src="images/download.png" alt="Download icon"></button></a>
+            </div>
+        </div>
+    </div>
+
+     <!--Commission-->
+    <div class="Commission">
+        <div class="CommissionBox">
+            <h1>Get In Touch</h1><br>
+            <p id="ComInfo">Ready to bring your next project to life? Whether you need custom pixel art assets, character design, or a full digital asset suite, we're here to help!</p>
+            <p id="ComEmail">gregoriomarklaurence014@gmail.com</p>
+            <p id="ComExtra">Based in the Matrix Grid, Global Digital Hub</p>
+        </div>
+        <div class="CommissionBox">
+            <form action="">
+               <div class="formRow">
+                    <div class="field">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="First Name">
+                    </div>
+                    <div class="field">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Last Name">
+                    </div>
+                    <div class="field">
+                        <label for="emailAddress">Email Address*</label>
+                        <input type="text" id="emailAddress" name="emailAddress" placeholder="user@domain.ext">
+                    </div>
+               </div>
+
+                <fieldset class="projectType">
+                    <legend>Project Type*</legend>
+                    <label class="projectType_Option">
+                        <input type="radio" name="projectType" value="character">
+                        <span>Character</span>
+                    </label>
+                    <label class="projectType_Option">
+                        <input type="radio" name="projectType" value="environment">
+                        <span>Environment</span>
+                    </label>
+                    <label class="projectType_Option">
+                        <input type="radio" name="projectType" value="asset">
+                        <span>Asset</span>
+                    </label>
+                    <small>Select the technical scope of the pixel art request.</small>
+                </fieldset>
+
+                <div class="field">
+                    <label for="message">Message *</label>
+                    <textarea name="message" id="message" rows="5" placeholder="Enter project specifications and technical requirements..." required></textarea>
+                </div>
+
+                <button type="submit" class="submitBtn">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!--Contact/Bottom Bar-->
+    <div class="Contact">
+        <div class="ContactBox">
+            <h1>Contact</h1>
+            <div class="myContact">
+                <img src="images/mail.png" alt="mail">
+                <p>gregoriomarklaurence014@gmail.com</p>
+            </div>
+            <div class="myContact">
+                <img src="images/phone.png" alt="phone">
+                <p>63+ 0992 427 6457</p>
+            </div>
+        </div>
+        <div class="ContactBox">
+            <h1>Follow</h1>
+            <div id="socials">
+                <div class="socials_box">
+                    <a href="https://www.facebook.com/Oreo0145" target="_blank">
+                        <img src="images/Fb.png" alt="">
+                    </a>
+                </div>
+                <div class="socials_box">
+                    <a href="">
+                        <img src="images/dc.png" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="ContactBox">
+            <h1>© 2026 BITSNESS. ALL RIGHTS RESERVED.</h1>
+            <p>PRIVACY POLICY | TERMS OF SERVICE</p>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,363 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* remove scrollbar on right side */
+html::-webkit-scrollbar {
+  display: none;
+}
+html {
+  scrollbar-width: none; /* Firefox & modern browsers */
+  -ms-overflow-style: none; /* Legacy IE and Edge */
+}
+
+/*Button Design*/
+.assetBtn{
+    justify-self: end;
+    padding: 8px 16px;
+    background-color: rgb(57, 255, 20);
+    color: black;
+    text-decoration: none;
+    border-radius: 2px;
+    border-bottom: 3px solid rgb(44, 201, 16);
+    border-left: 3px solid rgb(44, 201, 16);
+
+}
+.assetBtn:hover{
+    background-color: rgb(47, 216, 17);
+    border: none;
+}
+
+/*Top Bar design*/
+.topBar{
+    position: sticky;
+    background-color: black;
+    top: 0;
+    left: 0;
+    height: 64px;
+    padding: 0 24px;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+.logo{
+    color: White;
+}
+
+.Menu{
+    display: flex;
+    gap: 100px;
+}
+.Menu a{
+    text-decoration: none;
+    color: white;
+}
+.Menu a:hover{
+    color: rgb(57, 255, 20);
+}
+#Samples{
+    color: rgb(57, 255, 20);
+}
+
+/*==Portfolio section==*/
+.Portfolio{
+    background-color: black;
+    color: white;
+    padding: 30px;
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+.Portfolio_p1{
+    padding: 30px;
+    text-align: center;
+}
+.Portfolio_p1 p{
+    line-height: 1.8;
+}
+.Portfolio_p1 h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.Portfolio_Gallery{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.GalBox{
+    text-align: justify;
+}
+.GalBox p{
+    line-height: 1.8;
+}
+.Download{
+    background-color: rgb(57, 255, 20);
+    color: black;
+    border: none;
+    border-left: 3px solid rgb(44, 201, 16);
+    border-bottom: 3px solid rgb(44, 201, 16);
+    border-radius: 4px;
+    padding: 10px;
+    cursor: pointer;
+}
+.Download:hover{
+    background-color: rgb(47, 216, 17);
+}
+.Download img{
+    max-width: 20px;
+}
+
+/*==Commission==*/
+.Commission{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background-color: black;
+    color: white;
+    padding: 40px;
+    border-top: 2px solid rgb(45, 44, 44);
+}
+.CommissionBox{
+    margin-top: 60px;
+    padding: 30px;
+}
+.CommissionBox h1{
+    font-family: "Press Start 2P", system-ui;
+}
+#ComInfo{
+    line-height: 1.8;
+    font-size: 20px;
+}
+#ComEmail{
+    color: rgb(57, 255, 20);
+}
+#ComExtra{
+    color: rgb(137, 137, 137);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+.formRow{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+label, legend{
+    font-size: 14px;
+}
+input[type="text"], input[type="email"], textarea{
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    padding: 8px 0;
+    outline: none;
+    resize: none;
+    color: white;
+}
+input::placeholder, textarea::placeholder{
+    color: rgb(137, 137, 137);
+}
+.projectType{
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+.projectType_Option{
+    display: block;
+    cursor: pointer;
+    padding: 8px 0;
+    font-size: 17px;
+}
+.projectType_Option input{
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.projectType_Option span{
+    position: relative;
+    padding-left: 32px;
+}
+.projectType_Option span:hover{
+    color: rgb(57, 255, 20);
+    text-decoration: underline;
+}
+.projectType_Option span::before{
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 50%;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgb(57, 255, 20);
+    transform: translateY(-50%) scale(0);
+    transition: transform 0.15s;
+}
+.projectType_Option input:checked + span::before{
+    transform: translateY(-50%) scale(1);
+}
+.projectType_Option input:focus-visible + span{
+    outline: 1px dashed rgb(57, 255, 20);
+    outline-offset: 4px;
+}
+.projectType small{
+    display: block;
+    margin-top: 6px;
+    color: rgb(137, 137, 137);
+}
+.submitBtn{
+    background-color: rgb(57, 255, 20);
+    color: black;
+    border: none;
+    border-left: 3px solid rgb(44, 201, 16);
+    border-bottom: 3px solid rgb(44, 201, 16);
+    border-radius: 4px;
+    padding: 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.submitBtn:hover{
+    background-color: rgb(47, 216, 17);
+}
+
+/*==Contact/Bottom Bar==*/
+.Contact{
+    border-top: 2px solid rgb(45, 44, 44);
+    padding: 10px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: white;
+    background-color: black;
+    max-width: 1800px;
+    gap: 30px;
+    margin: 0 auto;
+}
+.ContactBox{
+    padding: 10px; 
+}
+.ContactBox h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 20px;
+}
+.myContact{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.myContact img{
+    width: 32px;
+    height: 32px;
+}
+#socials{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin: 0 auto;
+}
+
+/*Tablet*/
+@media (max-width: 1024px) {
+    .Menu { gap: 40px; }
+
+    .Portfolio { padding: 24px; padding-top: 40px; padding-bottom: 50px; }
+    .Portfolio_p1 h1 { font-size: 32px; margin-bottom: 30px; }
+    .Portfolio_Gallery { gap: 30px; }
+    .GalBox img { max-width: 100%; height: auto; }
+
+    .Commission { gap: 24px; padding: 30px 24px; }
+    .CommissionBox { margin-top: 30px; padding: 20px; }
+    #ComInfo { font-size: 17px; }
+
+    .Contact { padding: 10px 24px; gap: 16px; }
+}
+
+/*Phone*/
+@media (max-width: 768px) {
+    .topBar {
+        height: auto;
+        padding: 12px 16px;
+        grid-template-columns: 1fr auto;
+        row-gap: 10px;
+    }
+    .Menu {
+        grid-column: 1 / -1;
+        order: 3;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+    }
+
+    .Portfolio { padding: 16px; padding-top: 30px; padding-bottom: 40px; }
+    .Portfolio_p1 { padding: 16px; }
+    .Portfolio_p1 h1 { font-size: clamp(20px, 6vw, 26px); line-height: 1.4; }
+    .Portfolio_Gallery { grid-template-columns: 1fr; gap: 32px; }
+    .GalBox { text-align: left; }
+
+    .Commission { grid-template-columns: 1fr; padding: 24px 16px; gap: 0; }
+    .CommissionBox { margin-top: 20px; padding: 12px; }
+    .CommissionBox h1 { font-size: 20px; line-height: 1.4; }
+    #ComInfo { font-size: 15px; }
+
+    /* Form: stack paired fields, make controls full width */
+    .formRow { grid-template-columns: 1fr; gap: 28px; }
+    input[type="text"], input[type="email"], textarea { width: 100%; }
+    .projectType_Option { font-size: 16px; padding: 10px 0; } /* bigger tap target */
+    .submitBtn { width: 100%; }
+
+    .Contact { grid-template-columns: 1fr; padding: 10px 16px; }
+    .ContactBox h1 { font-size: 16px; }
+    #socials { flex-wrap: wrap; gap: 14px; }
+}
+
+/*Small Phone/
+@media (max-width: 480px) {
+    .Menu { gap: 10px 16px; font-size: 14px; }
+    .assetBtn { padding: 6px 12px; font-size: 14px; }
+    .Download { width: 100%; }
+}
+
+/*Overflow fix*/
+html, body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img, video, svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Let grid children shrink below their content width, the usual cause of right-side gaps */
+.topBar > *, .Intro > *, .Skills_Content > *, .aboutcontent > *,
+#processlayout > *, .Portfolio_Gallery > *, .Commission > *,
+.formRow > *, .Contact > * {
+    min-width: 0;
+}
+
+/* Long words, emails and headings wrap instead of pushing the page wider */
+h1, h2, h3, h5, p, a, label, .myContact {
+    overflow-wrap: anywhere;
+}
+
+input[type="text"], input[type="email"], textarea {
+    max-width: 100%;
+}

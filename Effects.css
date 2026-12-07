@@ -1,0 +1,77 @@
+/* ===== Pop-up-from-below animation ===== */
+@keyframes popUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.pop-up {
+    opacity: 0;                       /* hidden until the animation starts */
+    animation: popUp 0.8s ease-out forwards;
+}
+.delay-1 { animation-delay: 0.15s; }
+.delay-2 { animation-delay: 0.30s; }
+.delay-3 { animation-delay: 0.45s; }
+.delay-4 { animation-delay: 0.60s; }
+
+@media (prefers-reduced-motion: reduce) {
+    .pop-up { animation: none; opacity: 1; }
+}
+
+/* ===== Commission submitted modal ===== */
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;                    /* above the top bar (1000) */
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.85);
+}
+.modalOverlay.open {
+    display: flex;
+}
+
+.modalBox {
+    width: 100%;
+    max-width: 420px;
+    padding: 44px 36px 36px;
+    text-align: center;
+    background-color: rgb(45, 44, 44);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    font-family: "JetBrains Mono", monospace;
+    animation: popUp 0.4s ease-out;
+}
+.modalBox h2 {
+    font-family: "Press Start 2P", system-ui;
+    margin: 0 0 14px;
+    font-size: 28px;
+    font-weight: 500;
+}
+.modalBox .modalLead {
+    margin: 0 0 10px;
+    font-size: 16px;
+}
+.modalBox .modalSmall {
+    margin: 0 0 32px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: white;
+}
+.modalBox button {
+    width: 100%;
+    padding: 12px;
+    background: #5ecb3f;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 3px 8px rgba(94, 203, 63, 0.4);
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+.modalBox button:hover {
+    background: #4fb832;
+}

@@ -1,0 +1,236 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* remove scrollbar on right side */
+html::-webkit-scrollbar {
+  display: none;
+}
+html {
+  scrollbar-width: none; /* Firefox & modern browsers */
+  -ms-overflow-style: none; /* Legacy IE and Edge */
+}
+/*Button Design*/
+.assetBtn{
+    justify-self: end;
+    padding: 8px 16px;
+    background-color: rgb(57, 255, 20);
+    color: black;
+    text-decoration: none;
+    border-radius: 2px;
+    border-bottom: 3px solid rgb(44, 201, 16);
+    border-left: 3px solid rgb(44, 201, 16);
+
+}
+.assetBtn:hover{
+    background-color: rgb(47, 216, 17);
+    border: none;
+}
+
+/*Top Bar design*/
+.topBar{
+    position: sticky;
+    background-color: black;
+    top: 0;
+    left: 0;
+    height: 64px;
+    padding: 0 24px;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+.logo{
+    color: White;
+}
+
+.Menu{
+    display: flex;
+    gap: 100px;
+}
+.Menu a{
+    text-decoration: none;
+    color: white;
+}
+.Menu a:hover{
+    color: rgb(57, 255, 20);
+}
+#About{
+    color: rgb(57, 255, 20);
+}
+
+/*==ABOUT==*/
+.about{
+    padding: 30px;
+    margin: 0 auto;
+    background-color: black;
+    color: white;
+}
+.about h1{
+    font-size: 40px;
+    font-family: "Press Start 2P", system-ui;
+}
+.aboutcontent{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+.aboutcontent_box{
+    background-color:  rgb(28, 27, 27);
+    padding: 200px 50px;
+}
+#aboutcontent_box_left{
+    text-align: justify;
+    font-size: 20px;
+}
+#aboutcontent_box_left p{
+    line-height: 1.8;
+}
+#aboutcontent_box_left img{
+    max-width: 256px;
+}
+/*==Process==*/
+.Process{
+    color: white;
+    padding: 100px 50px;
+    background-color: black;
+}
+.Process h1, h5{
+    font-family: "Press Start 2P", system-ui;
+}
+
+#processlayout{
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+.processBox h1{
+    color: rgb(57, 255, 20);
+}
+.processBox p{
+    line-height: 1.8;
+}
+
+/*==Contact/Bottom Bar==*/
+.Contact{
+    border-top: 2px solid rgb(45, 44, 44);
+    padding: 10px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: white;
+    background-color: black;
+    max-width: 1800px;
+    gap: 30px;
+    margin: 0 auto;
+}
+.ContactBox{
+    padding: 10px; 
+}
+.ContactBox h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 20px;
+}
+.myContact{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.myContact img{
+    width: 32px;
+    height: 32px;
+}
+#socials{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin: 0 auto;
+}
+
+/*TAblet*/
+@media (max-width: 1024px) {
+    .Menu { gap: 40px; }
+
+    .about h1 { font-size: 32px; }
+    .aboutcontent { gap: 30px; }
+    .aboutcontent_box { padding: 80px 30px; }
+    #aboutcontent_box_left { font-size: 17px; }
+
+    .Process { padding: 60px 30px; }
+    #processlayout { grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 50px; }
+
+    .Contact { padding: 10px 24px; gap: 16px; }
+}
+
+/*Phone*/
+@media (max-width: 768px) {
+    .topBar {
+        height: auto;
+        padding: 12px 16px;
+        grid-template-columns: 1fr auto;
+        row-gap: 10px;
+    }
+    .Menu {
+        grid-column: 1 / -1;
+        order: 3;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+    }
+
+    .about { padding: 16px; }
+    .about h1 { font-size: clamp(20px, 6vw, 26px); line-height: 1.4; }
+    .aboutcontent { grid-template-columns: 1fr; gap: 20px; }
+    .aboutcontent_box { padding: 40px 20px; }
+    #aboutcontent_box_left { font-size: 16px; text-align: left; }
+    #aboutcontent_box_left img { max-width: 100%; height: auto; }
+
+    .Process { padding: 40px 20px; }
+    .Process h1 { font-size: 22px; }
+    #processlayout { grid-template-columns: 1fr; gap: 28px; margin-top: 30px; }
+
+    .Contact { grid-template-columns: 1fr; padding: 10px 16px; }
+    .ContactBox h1 { font-size: 16px; }
+    #socials { flex-wrap: wrap; gap: 14px; }
+}
+
+/*small phone*/
+@media (max-width: 480px) {
+    .Menu { gap: 10px 16px; font-size: 14px; }
+    .assetBtn { padding: 6px 12px; font-size: 14px; }
+    #aboutcontent_box_left { font-size: 15px; }
+}
+
+/*Overflow fix*/
+html, body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img, video, svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Let grid children shrink below their content width, the usual cause of right-side gaps */
+.topBar > *, .Intro > *, .Skills_Content > *, .aboutcontent > *,
+#processlayout > *, .Portfolio_Gallery > *, .Commission > *,
+.formRow > *, .Contact > * {
+    min-width: 0;
+}
+
+/* Long words, emails and headings wrap instead of pushing the page wider */
+h1, h2, h3, h5, p, a, label, .myContact {
+    overflow-wrap: anywhere;
+}
+
+input[type="text"], input[type="email"], textarea {
+    max-width: 100%;
+}
